@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lazar Majstorovic Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar">
+      <div class="logo">Lazar Majstorovic</div>
+
+      <input type="checkbox" id="menu-toggle">
+      <label for="menu-toggle" class="menu-icon">&#9776;</label>
+
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+<section id="home" class="hero">
+  <img src="code.jpg" alt="Hero Image" class="hero-img">
+  <div class="hero-text">
+    <h1>Welcome to My Portfolio</h1>
+    <p>Frontend Developer | Designer | Dreamer</p>
+  </div>
+</section>
+
+  <section id="about" class="about-skills">
+  <h2>About Me</h2>
+  <p>I’m a front-end developer with a love for clean interfaces and meaningful user experiences.
+    And these are my most valuable skills.
+  </p>
+  
+  <div class="skills-grid">
+    <div class="skill">HTML & CSS</div>
+    <div class="skill">JavaScript</div>
+    <div class="skill">Python</div>
+    <div class="skill">C++</div>
+    <div class="skill">Blender</div>
+    <div class="skill">Responsive Design</div>
+    <div class="skill">React</div>
+    <div class="skill">C#</div>
+  </div>
+</section>
+
+<section class="about-expanded">
+  <h2>My Journey</h2>
+  <div class="about-expanded-content">
+    <p>I’ve always been fascinated by the way creativity and logic come together in code. I started out experimenting with small designs and learning how structure and color affect the way people feel on a website. That curiosity quickly turned into a passion for building clean, functional, and expressive user experiences.</p>
+    
+    <p>For me, web development isn’t just about syntax or pixels — it’s about *expression*. Each project is a puzzle that challenges me to find the perfect balance between aesthetics and usability. I love working on ideas that make people stop and think, or simply smile because something just feels right.</p>
+
+    <p>Outside of coding, I’m into games, storytelling, and digital art — things that let me explore imagination from different angles. I believe that every great idea starts with curiosity and grows with persistence.</p>
+  </div>
+</section>
+
+<section id="projects" class="projects">
+  <h2>Projects</h2>
+
+  <div class="projects-grid">
+    <article class="project-card">
+      <img src="watches.png" alt="Screenshot of Lisbon Chair Shop landing page" loading="lazy">
+      <div class="project-info">
+        <h3>Watches for Men and Women</h3>
+        <p>E-commerce landing page built with pure HTML &amp; CSS. Fully responsive, CSS-Grid product gallery, smooth hover animations.</p>
+        <div class="tags">
+          <span>HTML</span><span>CSS</span><span>Grid</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/majstoroviclazar9-collab/Portfolio-/blob/main/Glavni%20domaci/index.html" target="_blank" rel="noopener" class="btn btn-primary">Live Demo</a>
+          <a href="https://github.com/majstoroviclazar9-collab/Portfolio-" target="_blank" rel="noopener" class="btn btn-secondary">GitHub</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="project-card">
+      <img src="chairs.png" alt="Screenshot of Project Two" loading="lazy">
+      <div class="project-info">
+        <h3>Bestselling Chairs</h3>
+        <p>This project showcases a modern and responsive web layout for a chair collection, built entirely with HTML and CSS.</p>
+        <div class="tags">
+          <span>HTML</span><span>CSS</span>
+        </div>
+        <div class="project-links">
+          <a href="#" target="_blank" rel="noopener" class="btn btn-primary">Live Demo</a>
+          <a href="https://github.com/majstoroviclazar9-collab/Portfolio-" target="_blank" rel="noopener" class="btn btn-secondary">GitHub</a>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+  <section class="contact" id="contact">
+  <h2>Contact Me</h2>
+  <p>If you’d like to get in touch, collaborate, or just say hello, fill out the form below.</p>
+
+  <div class="contact-container">
+    <form class="contact-form">
+      <div class="form-group">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+      </div>
+
+      <input type="text" name="subject" placeholder="Subject">
+
+      <select name="project-type">
+        <option value="">Select Project Type</option>
+        <option value="web">Web Development</option>
+        <option value="design">Design</option>
+        <option value="collab">Collaboration</option>
+        <option value="other">Other</option>
+      </select>
+
+      <input type="text" name="budget" placeholder="Estimated Budget (optional)">
+      
+      <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+
+      <label class="checkbox">
+        <input type="checkbox" required>
+        <span>I agree to be contacted.</span>
+      </label>
+
+      <button type="submit">Send Message</button>
+    </form>
+
+    <div class="contact-info">
+      <h3>Get in touch</h3>
+      <p><strong>Email:</strong> <a href="mailto:majstoroviclazar9@gmail.com">majstoroviclazar9@gmail.com</a></p>
+      <p><strong>Location:</strong> Ralja, Serbia</p>
+      <p><strong>Available for:</strong> Freelance work & collaborations</p>
+    </div>
+  </div>
+</section>
+
+  <footer>
+    <p>&copy; 2025 Lazar Majstorovic</p>
+  </footer>
+
+</body>
+</html>
